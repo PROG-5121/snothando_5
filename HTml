@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delicious Bites Restaurant</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f8f8f8;
+      color:#333;
+    }
+
+    header{
+      background:#111;
+      color:white;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header h1{
+      color:#ff9800;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff9800;
+    }
+
+    .hero{
+      height:90vh;
+      background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:40px;
+      border-radius:10px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      background:#ff9800;
+      color:white;
+      padding:12px 25px;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e68900;
+    }
+
+    section{
+      padding:70px 50px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:36px;
+      color:#ff9800;
+    }
+
+    .menu-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .menu-item{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .menu-item:hover{
+      transform:translateY(-5px);
+    }
+
+    .menu-item img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .menu-content{
+      padding:20px;
+    }
+
+    .menu-content h3{
+      margin-bottom:10px;
+    }
+
+    .price{
+      color:#ff9800;
+      font-weight:bold;
+      margin-top:10px;
+    }
+
+    .about{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:40px;
+    }
+
+    .about img{
+      width:100%;
+      max-width:500px;
+      border-radius:10px;
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin:10px 0;
+      font-size:18px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+
+      .hero h2{
+        font-size:35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Delicious Bites</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Welcome to Delicious Bites</h2>
+      <p>Fresh Ingredients, Tasty Meals & Great Experience</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2 class="section-title">Our Menu</h2>
+
+    <div class="menu-container">
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pizza">
+        <div class="menu-content">
+          <h3>Italian Pizza</h3>
+          <p>Cheesy pizza topped with fresh vegetables and herbs.</p>
+          <div class="price">$15</div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger">
+        <div class="menu-content">
+          <h3>Classic Burger</h3>
+          <p>Juicy beef burger with crispy fries and sauces.</p>
+          <div class="price">$12</div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468" alt="Pasta">
+        <div class="menu-content">
+          <h3>Creamy Pasta</h3>
+          <p>Rich creamy pasta with parmesan cheese.</p>
+          <div class="price">$14</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9" alt="Restaurant">
+
+      <div class="about-text">
+        <h3>We Serve Quality Food</h3>
+        <p>
+          Delicious Bites is a modern restaurant offering freshly prepared meals,
+          friendly service, and a cozy atmosphere. We believe in using quality
+          ingredients to create unforgettable dining experiences.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact">
+      <p>📍 123 Food Street, Your City</p>
+      <p>📞 +1 234 567 890</p>
+      <p>✉️ info@deliciousbites.com</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Delicious Bites Restaurant | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
